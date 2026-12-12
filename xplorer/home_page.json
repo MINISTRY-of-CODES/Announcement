@@ -1,11 +1,9 @@
 {
-  "title": "网络连接已恢复，如果还无法加载出内容，请重新登录",
-  "title_en": "👋 The network connection has been restored. If the content still cannot be loaded, please log in again.",
-  "content": "👋 网络连接已恢复，如果还无法加载出内容，请重新登录",
-  "content_en": "👋 The network connection has been restored. If the content still cannot be loaded, please log in again.",
-  "goto": "",
-  "time": "2025-10-09",
-  "end_time": "2026-09-30",
-  "level": "info",
-  "version": "1.9.0"
+  "title": "Xplorer 已停止服务，请改用 Lumo",
+  "title_en": "Xplorer has shut down. Please switch to Lumo",
+  "content": "Xplorer 已停止服务。你在 Xplorer 发的帖子和评论已经迁到 Lumo，点这里下载 Lumo，用学校邮箱认证后就能找回。",
+  "content_en": "Xplorer has shut down. Your posts and comments have moved to Lumo. Tap here to download Lumo, then verify with your school email to get them back.",
+  "goto": "https://www.lumate.my/d/xplorer",
+  "time": "2026-12-13",
+  "level": "info"
 }
